@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232c52'/%3E%3Cpath d='M13 28 L15 8 L17 8 L19 28 Z' fill='%23f2ead8'/%3E%3Crect x='14' y='4' width='4' height='4' fill='%23ffd98a'/%3E%3C/svg%3E">
+<title>The Lighthouse Letter — a point and click mystery</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #14101c;
+  }
+  #game {
+    display: block;
+    width: min(100vw, 160vh);
+    height: auto;
+    max-height: 100vh;
+    margin: 0 auto;
+    touch-action: none;
+    image-rendering: auto;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="The Lighthouse Letter: a point and click mystery. Click the rowboat, the tide pool, Moss the cat and the lighthouse door; use the pack at the bottom."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
